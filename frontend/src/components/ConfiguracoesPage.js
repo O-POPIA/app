@@ -17,7 +17,7 @@ import {
   Upload
 } from 'lucide-react';
 import { toast } from 'sonner';
-import { Switch } from '../components/ui/switch';
+import { Switch } from './ui/switch';
 
 const ConfiguracoesPage = () => {
   const [settings, setSettings] = useState({
